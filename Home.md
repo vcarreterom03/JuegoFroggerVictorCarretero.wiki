@@ -3,7 +3,12 @@
 **<p align="center">JUEGO FROGGER<p>**
 <p align="justify">Mi proyecto consiste en el clasico Frogger en el cual debes de alcanzar los 4 nenúfares para ganar esquivando diferentes elementos, si chocas con alguno perderás una vida y cuando esta este en 0 habrás fracasado</p>
 
-![Pantalla del juego](https://drive.google.com/file/d/1DQyslLCPTAwmI365Igope5ewUO_GRiZD/view?usp=sharing)
+<h6> CONTROLES: <h6>
+
+* Izquierda: clic izquierdo del ratón
+* Derecha: clic derecho del ratón
+* Arriba: clic en el cursor del ratón
+* Abajo: pulsar a la vez el clic izquierdo y derecho del ratón (puede fallar)
 
 
 
